@@ -1,4 +1,4 @@
-## [v1.8.0] - 2025-11-20(D-Day Logic & UI Polish Update)
+## [v1.8.0] - 2025-11-20(D-Day Logic & UI Polish Update) ###<LAST UPDATE OF 2025🪖>
 ### Added🆕
 - 3·6·9월 모의고사 D-Day 자동 전환 기능 추가
 - 모든 모의고사 종료 시 자동 응원 메시지 출력
