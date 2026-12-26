@@ -1,3 +1,12 @@
+## [v1.9.0] - 2026-12-26(2027 Update) 
+<FIRST & LAST UPDATE OF 2026>
+### Added🆕
+- 2027년 3·6·8월 모의고사 및 수능 날짜 추가
+
+### Changed♻️
+- 서바이벌 모의고사 → 모의고사로 변경
+
+
 ## [v1.8.0] - 2025-11-20(D-Day Logic & UI Polish Update) 
 <LAST UPDATE OF 2025🪖>
 ### Added🆕
